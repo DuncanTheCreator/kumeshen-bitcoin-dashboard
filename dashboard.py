@@ -50,7 +50,7 @@ try:
 
     if choice == "1":
         btc = float(input("\nHow much BTC do you have? Example 0.05: "))
-        print(f"\n{b tc} BTC = R{btc * zar:,.2f}")
+        print(f"\n{btc} BTC = R{btc * zar:,.2f}")
         print(f"{btc} BTC = ${btc * usd:,.2f}")
         if btc >= 1:
             print("WHOLE COINER! Respect!")
